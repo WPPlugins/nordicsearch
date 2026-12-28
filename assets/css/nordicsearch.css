@@ -1,0 +1,146 @@
+/* NordicSearch form, dropdown and mobile overlay. Override via --nordicsearch-* custom properties.
+   The palettes are set through :where() (specificity 0): a store's own `.nordicsearch-form { --nordicsearch-bg: ... }` wins over
+   both the light and the dark palette. Dark comes later in the file, so it wins over light. */
+:where(.nordicsearch-form, .nordicsearch-portal, .nordicsearch-overlay) {
+	--nordicsearch-bg: #fff;
+	--nordicsearch-fg: #1d2327;
+	--nordicsearch-muted: #50575e;
+	--nordicsearch-border: #8c8f94;
+	--nordicsearch-line: #dcdcde;
+	--nordicsearch-accent: #0b5cad;
+	--nordicsearch-accent-fg: #fff;
+	--nordicsearch-focus: var(--nordicsearch-fg); /* focus ring and active marker: always the text colour, never the store accent */
+	--nordicsearch-hover: #eef3f9;
+	--nordicsearch-mark: #fff1a8;
+	--nordicsearch-danger: #a12600;
+	--nordicsearch-radius: 10px;
+	--nordicsearch-shadow: 0 10px 30px rgba(0, 0, 0, .14), 0 2px 6px rgba(0, 0, 0, .08);
+	--nordicsearch-z: 100000;
+}
+/* Dark palette: chosen by data-ns-theme (set by the script: explicit setting, or the background behind the field). Text 4.5:1+, focus 3:1+. */
+:where(.nordicsearch-form[data-ns-theme="dark"], .nordicsearch-portal[data-ns-theme="dark"], .nordicsearch-overlay[data-ns-theme="dark"], [data-ns-theme="dark"] .nordicsearch-dropdown) {
+	--nordicsearch-bg: #1e1f22;
+	--nordicsearch-fg: #f0f0f1;
+	--nordicsearch-muted: #b4b9be;
+	--nordicsearch-border: #8a8f96;
+	--nordicsearch-line: #3a3d42;
+	--nordicsearch-accent: #7db7ff;
+	--nordicsearch-accent-fg: #101214;
+	--nordicsearch-hover: #2c2f34;
+	--nordicsearch-mark: #5a4b00;
+	--nordicsearch-danger: #ff9b7a;
+	--nordicsearch-shadow: 0 10px 30px rgba(0, 0, 0, .6);
+}
+.nordicsearch-form { position: relative; margin: 0; font: inherit; color: inherit; }
+.nordicsearch-form *, .nordicsearch-dropdown *, .nordicsearch-overlay * { box-sizing: border-box; }
+.nordicsearch-sr {
+	position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+	overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+.nordicsearch-field { position: relative; display: flex; align-items: stretch; width: 100%; }
+.nordicsearch-form .nordicsearch-input, .nordicsearch-overlay .nordicsearch-input, .nordicsearch-input {
+	flex: 1 1 auto; min-width: 0; min-height: 44px; margin: 0; padding: 8px 14px;
+	font: inherit; font-size: max(16px, 1em); line-height: 1.4;
+	color: var(--nordicsearch-fg) !important; background-color: var(--nordicsearch-bg) !important; /* themes restyle input[type=search]; the palette must win */
+	border: 1px solid var(--nordicsearch-border); border-radius: var(--nordicsearch-radius) 0 0 var(--nordicsearch-radius);
+	background-image: none; /* a theme gradient on input[type=search] would break the text contrast; the loading shimmer below is more specific */
+	-webkit-appearance: none; appearance: none;
+}
+.nordicsearch-input::placeholder { color: var(--nordicsearch-muted); opacity: 1; }
+.nordicsearch-submit {
+	flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
+	min-width: 48px; min-height: 44px; margin: 0; padding: 0 12px; cursor: pointer;
+	color: var(--nordicsearch-accent-fg); background: var(--nordicsearch-accent);
+	border: 1px solid var(--nordicsearch-accent); border-radius: 0 var(--nordicsearch-radius) var(--nordicsearch-radius) 0;
+}
+.nordicsearch-form .nordicsearch-input:focus-visible, .nordicsearch-form .nordicsearch-submit:focus-visible, .nordicsearch-overlay .nordicsearch-input:focus-visible, .nordicsearch-overlay .nordicsearch-close:focus-visible, .nordicsearch-input:focus-visible, .nordicsearch-submit:focus-visible, .nordicsearch-close:focus-visible {
+	/* Inside the control: a header or widget with overflow:hidden cannot clip it. The 2px gap inside the ring is the field colour. */
+	outline: 3px solid var(--nordicsearch-focus); outline-offset: -3px; position: relative; z-index: 1;
+	box-shadow: inset 0 0 0 5px var(--nordicsearch-bg);
+}
+.nordicsearch-form .nordicsearch-submit:focus-visible { outline-color: var(--nordicsearch-accent-fg); box-shadow: inset 0 0 0 5px var(--nordicsearch-accent); }
+.nordicsearch-form.is-loading .nordicsearch-input, .nordicsearch-overlay.is-loading .nordicsearch-input, .is-loading .nordicsearch-input {
+	background-image: linear-gradient(90deg, transparent, var(--nordicsearch-hover), transparent);
+	background-size: 40% 100%; background-repeat: no-repeat; background-position: -40% 0;
+	animation: nordicsearch-load 1s linear infinite;
+}
+@keyframes nordicsearch-load { to { background-position: 140% 0; } }
+@keyframes nordicsearch-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@keyframes nordicsearch-in-up { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+.nordicsearch-dropdown {
+	position: absolute; top: 100%; left: 0; right: 0; z-index: var(--nordicsearch-z); margin-top: 6px;
+	max-height: min(70vh, 520px); overflow-y: auto; overscroll-behavior: contain;
+	font: inherit; color: var(--nordicsearch-fg); background: var(--nordicsearch-bg);
+	border: 1px solid var(--nordicsearch-line); border-radius: var(--nordicsearch-radius); box-shadow: var(--nordicsearch-shadow);
+}
+.nordicsearch-dropdown:not(.is-inline):not(.is-overlay) > .nordicsearch-list { animation: nordicsearch-in .15s ease-out; }
+.nordicsearch-dropdown[hidden] { display: none; }
+.nordicsearch-dropdown:focus-visible { outline: 3px solid var(--nordicsearch-focus); outline-offset: -3px; }
+.nordicsearch-dropdown.nordicsearch-portal { position: fixed; right: auto; margin: 0; }
+.nordicsearch-dropdown.is-up > .nordicsearch-list { animation-name: nordicsearch-in-up; }
+.nordicsearch-dropdown.is-inline { position: static; margin: 6px 0 0; animation: none; box-shadow: none; max-height: none; width: 100% !important; }
+.nordicsearch-list { margin: 0; padding: 4px 0; list-style: none; }
+.nordicsearch-item { margin: 0; padding: 0; }
+.nordicsearch-link {
+	display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 4px 12px;
+	color: inherit; text-decoration: none; box-shadow: none; transition: background-color .12s;
+}
+.nordicsearch-option.is-active, .nordicsearch-option:hover { background: var(--nordicsearch-hover); }
+.nordicsearch-option.is-active { box-shadow: inset 4px 0 0 var(--nordicsearch-focus); }
+.nordicsearch-thumb { flex: 0 0 52px; width: 52px; height: 52px; border-radius: 8px; overflow: hidden; background: var(--nordicsearch-hover); }
+.nordicsearch-thumb img { display: block; width: 52px; height: 52px; max-width: none; object-fit: cover; }
+.nordicsearch-body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.nordicsearch-name { overflow-wrap: break-word; line-height: 1.3; }
+.nordicsearch-mark { color: inherit; background: var(--nordicsearch-mark); font-weight: 700; border-radius: 3px; }
+.nordicsearch-excerpt {
+	display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+	font-size: .8125em; line-height: 1.35; color: var(--nordicsearch-muted);
+}
+.nordicsearch-meta { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: .8125em; color: var(--nordicsearch-muted); }
+.nordicsearch-stock { color: var(--nordicsearch-danger); font-weight: 600; }
+.nordicsearch-price { flex: 0 0 auto; margin-left: auto; padding-left: 8px; font-weight: 600; text-align: right; white-space: nowrap; }
+.nordicsearch-price .amount, .nordicsearch-price .woocommerce-Price-amount, .nordicsearch-price bdi, .nordicsearch-price ins { color: inherit; } /* themes colour .amount (OceanWP: axe color-contrast); the palette must win */
+.nordicsearch-price del { color: var(--nordicsearch-muted); font-weight: 400; }
+.nordicsearch-price ins { text-decoration: none; }
+.nordicsearch-price .screen-reader-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.nordicsearch-more { border-top: 1px solid var(--nordicsearch-line); }
+.nordicsearch-more .nordicsearch-link { justify-content: center; min-height: 48px; color: var(--nordicsearch-fg); font-weight: 600; text-decoration: underline; }
+.nordicsearch-empty { padding: 14px 16px; color: var(--nordicsearch-muted); }
+
+/* Mobile overlay */
+.nordicsearch-overlay {
+	position: fixed; top: 0; left: 0; z-index: var(--nordicsearch-z); display: flex; flex-direction: column;
+	width: 100%; height: 100%; overflow: hidden; font: inherit; color: var(--nordicsearch-fg); background: var(--nordicsearch-bg);
+	animation: nordicsearch-fade .15s ease-out;
+}
+@keyframes nordicsearch-fade { from { opacity: 0; } to { opacity: 1; } }
+.nordicsearch-bar { flex: 0 0 auto; display: flex; gap: 8px; align-items: center; padding: 10px 12px; border-bottom: 1px solid var(--nordicsearch-line); }
+.nordicsearch-bar .nordicsearch-input { border-radius: var(--nordicsearch-radius); }
+.nordicsearch-close {
+	flex: 0 0 auto; width: 48px; height: 48px; margin: 0; padding: 0; font: inherit; font-size: 28px; line-height: 1; cursor: pointer;
+	color: var(--nordicsearch-fg); background: transparent; border: 0; border-radius: var(--nordicsearch-radius);
+}
+.nordicsearch-dropdown.is-overlay {
+	position: static; flex: 1 1 auto; margin: 0; max-height: none; border: 0; border-radius: 0; box-shadow: none; animation: none;
+}
+.nordicsearch-overlay .nordicsearch-link { min-height: 64px; }
+
+@media (prefers-reduced-motion: reduce) {
+	.nordicsearch-form.is-loading .nordicsearch-input, .nordicsearch-overlay.is-loading .nordicsearch-input, .is-loading .nordicsearch-input { animation: none; background-image: none; }
+	.nordicsearch-dropdown > .nordicsearch-list, .nordicsearch-overlay { animation: none !important; }
+	.nordicsearch-link { transition: none; }
+}
+@media (forced-colors: active) {
+	.nordicsearch-option.is-active { outline: 2px solid Highlight; }
+}
+
+.nordicsearch-group { padding: 6px 12px 2px; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--nordicsearch-muted); }
+.nordicsearch-groupbox { margin: 0; padding: 0; list-style: none; }
+.nordicsearch-sublist { margin: 0; padding: 0; list-style: none; }
+.nordicsearch-term .nordicsearch-link, .nordicsearch-goto .nordicsearch-link { min-height: 36px; }
+.nordicsearch-goto .nordicsearch-name, .nordicsearch-goto .nordicsearch-body { font-weight: 600; }
+@media (max-width: 599.98px) {
+	.nordicsearch-term .nordicsearch-link, .nordicsearch-goto .nordicsearch-link { min-height: 44px; }
+	.nordicsearch-close { min-width: 44px; min-height: 44px; }
+}

@@ -1,0 +1,39 @@
+Snowball stemmers for NordicSearch (da, de, sv, fr, nb, es, it)
+===============================================
+
+Origin: wamania/php-stemmer 4.0.0 (MIT, see LICENSE). Only Stemmer/Stemmer.php (the interface) is unchanged.
+
+Why rewritten: wamania follows an older Snowball version than libstemmer_c 3.1.0, which the search engine is
+calibrated on. Measured on the full vocabulary of the test catalogs, wamania differed on 36 (da), 1,529 (de) and
+527 (sv) words: Danish undoubling (the group "bdfgklmnprst" and the R1 boundary), German ae/oe/ue folding and the
+-et rule, Swedish -et rule.
+
+Danish.php, German.php and Swedish.php were therefore rewritten after Snowball 3.1.0 (algorithms/danish.sbl,
+german.sbl, swedish.sbl). Snowball.php is shared helper code. Joomla\String\StringHelper is not used.
+The apostrophe rules (only relevant for words containing "'") are left out, because the engine's tokens never
+contain an apostrophe.
+
+Namespace: all five files live in the namespace NordicSearch\Vendor\Snowball (originally Wamania\Snowball\Stemmer),
+so they cannot collide with another plugin that ships wamania/php-stemmer. Stemmers.php only loads them if the
+class does not exist yet (class_exists). Every file has an ABSPATH check. The algorithms are unchanged.
+
+Verification: the stems were compared with the reference Snowball 3.1.0 implementation on every word of the test
+catalogs, with no differences.
+
+French (added for fr): French.php is a rewrite after Snowball 3.1.0 (algorithms/french.sbl) of wamania/php-stemmer 4.0.0's French stemmer,
+because wamania's version deviates from libstemmer_c 3.1.0 (no oux rule, par/col/tap/ni exceptions, fail() semantics). The elision rule is left out
+(tokens never contain an apostrophe). Verified against PyStemmer 3.1.0 on all 34,714 tokens (without digits) of the fr catalogs and queries, with no differences.
+
+Norwegian (added for nb): Norwegian.php is a rewrite after Snowball 3.1.0 (algorithms/norwegian.sbl) of wamania/php-stemmer 4.0.0 Norwegian stemmer (ers and erte/ert rules).
+The apostrophe rules are left out (tokens never contain an apostrophe). Verified against PyStemmer 3.1.0 on all tokens of the nb catalogs and queries.
+
+Spanish (added for es): Spanish.php is written after Snowball 3.1.0 (algorithms/spanish.sbl) in the same style as French.php and Norwegian.php
+(wamania/php-stemmer 4.0.0 is not used for it). Verified against PyStemmer 3.1.0 on all tokens of the es catalogs and queries.
+
+Italian (added for it): Italian.php is written after Snowball 3.1.0 (algorithms/italian.sbl) in the same style as Spanish.php
+(wamania/php-stemmer 4.0.0 is not used for it). Verified against PyStemmer 3.1.0 on all tokens of the it catalogs and queries.
+
+Dutch (added for the nl engine pack, not yet selectable in the settings): Dutch.php is the classic Porter-based Snowball algorithm
+("dutch_porter", Snowball 3.1.0) in the same style as Norwegian.php (wamania/php-stemmer 4.0.0 is not used for it). Verified against
+PyStemmer 3.1.0 "dutch_porter" on all 29,910 tokens (without digits) of the nl catalogs and queries and on 138,151 synthetic words
+(affixes, double vowels, y/i between vowels, accents), with no differences.

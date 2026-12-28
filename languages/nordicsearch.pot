@@ -1,0 +1,951 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NordicSearch 1.3.2\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: nordicsearch\n"
+
+msgid ""
+"\"Changed\" is judged against FiboSearch Free's built-in default values "
+"(version 1.34), which are fixed in NordicSearch. Differences between "
+"FiboSearch versions may affect which settings are classified as changed. "
+"Values of unknown settings are not shown, and anything that looks like a key"
+" or a licence is hidden."
+msgstr ""
+
+msgid ""
+"%1$d of %2$d searches gave no results with %3$s. NordicSearch found results "
+"for %4$d of them."
+msgstr ""
+
+msgid "%1$s is outside what NordicSearch allows; %2$s was imported"
+msgstr ""
+
+msgid "%1$s of %2$s"
+msgstr ""
+
+msgid ""
+"%d FiboSearch synonyms are ready for NordicSearch Pro. They are kept and not"
+" lost."
+msgstr ""
+
+msgid "%d failed attempt(s)"
+msgstr ""
+
+msgid ""
+"%d further FiboSearch settings are at their defaults and have no equivalent "
+"either."
+msgstr ""
+
+msgid ""
+"%d more changed settings are not listed here (the list is capped). "
+"FiboSearch still has them."
+msgstr ""
+
+msgid "%d more entries are not listed (the list is capped)."
+msgstr ""
+
+msgid "%d results"
+msgstr ""
+
+msgid "%d suggestions available. Use up and down arrows to browse."
+msgstr ""
+
+msgid "%d synonyms are imported into NordicSearch Pro."
+msgstr ""
+
+msgid ""
+"%d synonyms are ready for NordicSearch Pro. They are kept and not lost."
+msgstr ""
+
+msgid ""
+"%s may record the test searches in its own statistics. NordicSearch does not"
+" record them."
+msgstr ""
+
+msgid "(a rebuild is planned)"
+msgstr ""
+
+msgid "(damaged value, not imported; the NordicSearch value is kept)"
+msgstr ""
+
+msgid "(unknown setting, value not shown)"
+msgstr ""
+
+msgid "(with errors)"
+msgstr ""
+
+msgid ""
+"A menu item uses a FiboSearch CSS class. Turn on \"Replace the theme search "
+"field\", or add the [nordicsearch] shortcode to the menu."
+msgstr ""
+
+msgid ""
+"A new rebuild from the start of %s has been scheduled. Until it is ready, "
+"visitors keep using the previous index, or the standard WooCommerce search "
+"for this language."
+msgstr ""
+
+msgid ""
+"A new rebuild from the start of all languages has been scheduled. Visitors "
+"keep using the previous indexes, or the standard WooCommerce search for a "
+"language that has none."
+msgstr ""
+
+msgid "A rebuild has been scheduled. It runs in the background."
+msgstr ""
+
+msgid "A rebuild of %s has been scheduled. It runs in the background."
+msgstr ""
+
+msgid ""
+"A rebuild of all languages has been scheduled. It runs in the background."
+msgstr ""
+
+msgid "Accent color"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Activate search statistics"
+msgstr ""
+
+msgid "Additional CSS"
+msgstr ""
+
+msgid "Automatic (match the store)"
+msgstr ""
+
+msgid "Automatic (store language)"
+msgstr ""
+
+msgid ""
+"Automatic reads the background behind the search field and picks the light "
+"or dark colors."
+msgstr ""
+
+msgid "Before language support"
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+msgid "Brands"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Checking your front page…"
+msgstr ""
+
+msgid "Choose a language to test the search."
+msgstr ""
+
+msgid "Choose at least one source and type or generate some searches."
+msgstr ""
+
+msgid "Choose language"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Color mode"
+msgstr ""
+
+msgid "Compare with FiboSearch as well"
+msgstr ""
+
+msgid "Confirmed: the NordicSearch field is on your front page."
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy support info"
+msgstr ""
+
+msgid "Could not be read"
+msgstr ""
+
+msgid ""
+"Count the searches your customers submit, and see which ones give no "
+"results. Off by default. Only the search term and the date are stored in "
+"your own database, summed per day: no IP addresses, cookies or user ids. "
+"Keystrokes in the suggestions are not counted, searches that look like "
+"personal data are not stored, and everything is deleted after 90 days."
+msgstr ""
+
+msgid "Custom CSS"
+msgstr ""
+
+msgid "Custom HTML"
+msgstr ""
+
+msgid ""
+"Custom HTML uses FiboSearch CSS classes. Replace the field with the "
+"NordicSearch block or the [nordicsearch] shortcode."
+msgstr ""
+
+msgid "Danish"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Delete statistics"
+msgstr ""
+
+msgid "Dismiss"
+msgstr ""
+
+msgid "Duplicate GTINs"
+msgstr ""
+
+msgid "Elementor (%d pages)"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Errors"
+msgstr ""
+
+msgid "FiboSearch bar (shown by NordicSearch)"
+msgstr ""
+
+msgid ""
+"FiboSearch is deactivated, not deleted. Its settings and data are untouched."
+msgstr ""
+
+msgid ""
+"FiboSearch is installed but inactive. Its shortcodes, blocks, widgets and "
+"menu items are not shown now. You can let NordicSearch show its own field in"
+" their place. FiboSearch settings are not imported and nothing is deleted."
+msgstr ""
+
+msgid ""
+"FiboSearch is network-activated, so it cannot be switched off from a single "
+"site. Nothing was changed."
+msgstr ""
+
+msgid ""
+"FiboSearch is network-activated. It cannot be switched off from a single "
+"site; ask the network administrator."
+msgstr ""
+
+msgid "FiboSearch saved search"
+msgstr ""
+
+msgid "FiboSearch saved searches without results"
+msgstr ""
+
+msgid ""
+"FiboSearch settings are not available (FiboSearch was never configured, or "
+"its settings were removed), so no list can be shown."
+msgstr ""
+
+msgid ""
+"FiboSearch widgets in page builders are not replaced. Use the NordicSearch "
+"Elementor widget or the shortcode in the same place."
+msgstr ""
+
+msgid "Find out what your customers cannot find"
+msgstr ""
+
+msgid "Fix them with NordicSearch Pro"
+msgstr ""
+
+msgid "GTIN lookup limit"
+msgstr ""
+
+msgid "German"
+msgstr ""
+
+msgid "Go to: %s"
+msgstr ""
+
+msgid "Hex color, empty = inherit from theme."
+msgstr ""
+
+msgid ""
+"I understand that FiboSearch is deactivated and that the limitations above "
+"are not moved."
+msgstr ""
+
+msgid ""
+"I want NordicSearch to show its field where FiboSearch fields were placed."
+msgstr ""
+
+msgid ""
+"If the store owner has switched on search statistics in NordicSearch, the "
+"product searches that visitors submit are counted on this website. Only the "
+"search term, the date and whether the search had results are stored, summed "
+"per day. No IP address, cookies or user ids are stored, and searches that "
+"look like an e-mail address, a phone number or a CPR number are not stored "
+"at all. The statistics are deleted after at most 90 days and are not sent to"
+" anyone."
+msgstr ""
+
+msgid "Import the settings listed above"
+msgstr ""
+
+msgid "Index not in use"
+msgstr ""
+
+msgid "Index status"
+msgstr ""
+
+msgid "Indexed products"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Language pack"
+msgstr ""
+
+msgid "Language removed"
+msgstr ""
+
+msgid "Last full check: %1$s, repaired: %2$d"
+msgstr ""
+
+msgid "Last update"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Limitation:"
+msgstr ""
+
+msgid "Marked (saved in this browser only)"
+msgstr ""
+
+msgid "Menu"
+msgstr ""
+
+msgid "Minimum characters"
+msgstr ""
+
+msgid "Navigation menu"
+msgstr ""
+
+msgid "Navigation menu (CSS class)"
+msgstr ""
+
+msgid "Never"
+msgstr ""
+
+msgid "No changed FiboSearch settings are left behind."
+msgstr ""
+
+msgid "No products found"
+msgstr ""
+
+msgid "No results"
+msgstr ""
+
+msgid "No results."
+msgstr ""
+
+msgid "No settings found to import."
+msgstr ""
+
+msgid "No submitted searches without results yet."
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "NordicSearch"
+msgstr ""
+
+msgid ""
+"NordicSearch has no search engine for this language. The standard "
+"WooCommerce search serves it, limited to this language."
+msgstr ""
+
+msgid ""
+"NordicSearch is not active for this store at the moment (standard search is "
+"used)."
+msgstr ""
+
+msgid ""
+"NordicSearch is switched on and FiboSearch is deactivated. The self-test is "
+"running."
+msgstr ""
+
+msgid "NordicSearch is switched on in place of FiboSearch."
+msgstr ""
+
+msgid "NordicSearch no longer takes over FiboSearch fields."
+msgstr ""
+
+msgid ""
+"NordicSearch now shows its search field where FiboSearch fields were placed."
+" FiboSearch was not touched."
+msgstr ""
+
+msgid ""
+"NordicSearch shows its field where FiboSearch shortcodes, blocks, widgets "
+"and menu items were placed. FiboSearch itself is untouched."
+msgstr ""
+
+msgid ""
+"NordicSearch supports Danish, German, Swedish, Dutch, French, Norwegian, "
+"Spanish and Italian stores. Your store language is not supported, so the "
+"standard WooCommerce search is used."
+msgstr ""
+
+msgid ""
+"Not confirmed (cache?). The NordicSearch field was not found on the front "
+"page a visitor gets. Clear your page cache and run the self-test again."
+msgstr ""
+
+msgid "Not moved (limitations)"
+msgstr ""
+
+msgid "Not now"
+msgstr ""
+
+msgid "Not relevant"
+msgstr ""
+
+msgid "Not supported"
+msgstr ""
+
+msgid "Not transferred"
+msgstr ""
+
+msgid "Not yet checked."
+msgstr ""
+
+msgid ""
+"Nothing changes until you click \"Switch\". FiboSearch is deactivated, not "
+"deleted, and you can switch back at any time."
+msgstr ""
+
+msgid "Nothing was changed. No language can be rebuilt."
+msgstr ""
+
+msgid ""
+"Nothing was changed. NordicSearch has no search engine for this language."
+msgstr ""
+
+msgid "Nothing was changed. The index is not up to date yet."
+msgstr ""
+
+msgid "Nothing was changed. The language is not known."
+msgstr ""
+
+msgid "Nothing was changed. The language plugin does not answer right now."
+msgstr ""
+
+msgid "Nothing was changed. Tick the confirmation box to switch."
+msgstr ""
+
+msgid "Number of suggestions"
+msgstr ""
+
+msgid ""
+"On a site with several languages, the language of the search (the language "
+"code of the website itself, such as da or de) is stored together with the "
+"search term."
+msgstr ""
+
+msgid "One search per line"
+msgstr ""
+
+msgid "Out of stock"
+msgstr ""
+
+msgid "Page builder"
+msgstr ""
+
+msgid "Pending changes"
+msgstr ""
+
+msgid "Phase: %1$s, products read: %2$d, last product id: %3$d"
+msgstr ""
+
+msgid "Placed with FiboSearch. NordicSearch shows its own search field here."
+msgstr ""
+
+msgid "Placeholder text"
+msgstr ""
+
+msgid "Preview of the NordicSearch field"
+msgstr ""
+
+msgid "Products"
+msgstr ""
+
+msgid ""
+"Read only from FiboSearch's own table: at most 50, the most frequent first, "
+"without IP addresses. Searches that look like personal data are skipped."
+msgstr ""
+
+msgid "Ready"
+msgstr ""
+
+msgid "Rebuild"
+msgstr ""
+
+msgid "Rebuild all languages"
+msgstr ""
+
+msgid "Rebuild from start"
+msgstr ""
+
+msgid "Rebuild now"
+msgstr ""
+
+msgid "Rebuilding"
+msgstr ""
+
+msgid "Relevant"
+msgstr ""
+
+msgid ""
+"Replace the WooCommerce and WordPress search fields with the NordicSearch "
+"field."
+msgstr ""
+
+msgid "Replace the theme search field"
+msgstr ""
+
+msgid ""
+"Replaced by NordicSearch (the setting \"Replace the theme search field\" is "
+"turned on)."
+msgstr ""
+
+msgid "Run search check"
+msgstr ""
+
+msgid "Run self-test"
+msgstr ""
+
+msgid "Running the search check…"
+msgstr ""
+
+msgid "SKU"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Search check"
+msgstr ""
+
+msgid "Search field"
+msgstr ""
+
+msgid "Search is temporarily unavailable"
+msgstr ""
+
+msgid "Search products"
+msgstr ""
+
+msgid "Search products…"
+msgstr ""
+
+msgid "Search statistics"
+msgstr ""
+
+msgid "Search statistics are off. Nothing is stored."
+msgstr ""
+
+msgid "Search statistics are on. Submitted searches are counted from now on."
+msgstr ""
+
+msgid "Search term"
+msgstr ""
+
+msgid "Searches"
+msgstr ""
+
+msgid "Searches generated from your category names"
+msgstr ""
+
+msgid "Searches per language"
+msgstr ""
+
+msgid "Searching…"
+msgstr ""
+
+msgid "See all results"
+msgstr ""
+
+msgid "See all results (%d)"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Settings that are imported"
+msgstr ""
+
+msgid "Shortcode"
+msgstr ""
+
+msgid "Show SKU"
+msgstr ""
+
+msgid "Show category and brand suggestions"
+msgstr ""
+
+msgid "Show image"
+msgstr ""
+
+msgid "Show price"
+msgstr ""
+
+msgid "Show short description"
+msgstr ""
+
+msgid ""
+"Show up to 3 matching categories and 2 brands above the products. The "
+"product list does not change."
+msgstr ""
+
+msgid "Skipped (looked like personal data): %d"
+msgstr ""
+
+msgid "Sources of searches"
+msgstr ""
+
+msgid "Standard search active"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Stop taking over"
+msgstr ""
+
+msgid "Submitted searches without results"
+msgstr ""
+
+msgid "Support information"
+msgstr ""
+
+msgid ""
+"Supported: [fibosearch] and [wcas-search-form] show the NordicSearch field."
+msgstr ""
+
+msgid ""
+"Supported: the FiboSearch bar in the menu shows the NordicSearch field."
+msgstr ""
+
+msgid ""
+"Supported: the FiboSearch block shows the NordicSearch field. It cannot be "
+"edited as a FiboSearch block; replace it with the NordicSearch block when "
+"convenient."
+msgstr ""
+
+msgid ""
+"Supported: the FiboSearch widget keeps its place and shows the NordicSearch "
+"field."
+msgstr ""
+
+msgid "Switch back to FiboSearch"
+msgstr ""
+
+msgid "Switch from FiboSearch"
+msgstr ""
+
+msgid "Switch off search statistics"
+msgstr ""
+
+msgid "Switch to NordicSearch"
+msgstr ""
+
+msgid "Switched back. FiboSearch is active again."
+msgstr ""
+
+msgid ""
+"Switched back: FiboSearch is active again and NordicSearch settings are as "
+"they were before the switch."
+msgstr ""
+
+msgid "Take over FiboSearch fields"
+msgstr ""
+
+msgid "Take over existing FiboSearch fields"
+msgstr ""
+
+msgid "Test search"
+msgstr ""
+
+msgid "Test your search"
+msgstr ""
+
+msgid ""
+"The 20 most frequent submitted searches without results in the last 30 days."
+msgstr ""
+
+msgid ""
+"The category name, a plural or definite form, and the name with a typical "
+"typo."
+msgstr ""
+
+msgid ""
+"The failed rebuild was discarded and a new rebuild from the start has been "
+"scheduled. Visitors keep using the previous index."
+msgstr ""
+
+msgid ""
+"The first index is being built. Until then the standard WooCommerce search "
+"is used."
+msgstr ""
+
+msgid ""
+"The index has not been built yet. The standard WooCommerce search is used "
+"until it is ready."
+msgstr ""
+
+msgid ""
+"The index must be up to date before you switch. Wait until the status above "
+"says \"Up to date\"."
+msgstr ""
+
+msgid ""
+"The index must be up to date first. Wait until the status above says \"Up to"
+" date\"."
+msgstr ""
+
+msgid ""
+"The index of this language has not been built yet. The standard WooCommerce "
+"search is used for it until the index is ready."
+msgstr ""
+
+msgid ""
+"The index of this language is not serving searches because the language "
+"plugin does not answer. Searches may return no results until it answers "
+"again."
+msgstr ""
+
+msgid ""
+"The index of this language is not serving searches: %s. The standard "
+"WooCommerce search is used for it, when the language can be determined."
+msgstr ""
+
+msgid ""
+"The index status of this language could not be read. Nothing was changed. "
+"Try again in a moment."
+msgstr ""
+
+msgid "The integration with %s has not been verified."
+msgstr ""
+
+msgid ""
+"The language %s that your NordicSearch Pro rules were written for no longer "
+"exists in the store. Those rules are not used any more."
+msgstr ""
+
+msgid "The language has been removed. Its index is cleaned up automatically."
+msgstr ""
+
+msgid ""
+"The language plugin does not answer right now. The last known languages are "
+"shown. Nothing is changed or rebuilt until it answers again."
+msgstr ""
+
+msgid ""
+"The previous index keeps serving visitors until the new one is complete."
+msgstr ""
+
+msgid ""
+"The rebuild could not be scheduled. Nothing was changed. Try again in a "
+"moment."
+msgstr ""
+
+msgid ""
+"The rebuild made no progress for 15 minutes and was released. It resumes "
+"where it stopped."
+msgstr ""
+
+msgid ""
+"The rebuild was interrupted several times (timeout or server restart). It "
+"resumes where it stopped."
+msgstr ""
+
+msgid ""
+"The rebuild was scheduled for some languages, but could not be scheduled "
+"for: %s. Try again for those."
+msgstr ""
+
+msgid ""
+"The scan stopped at its limits (200 pages and posts, 20 theme files); more "
+"places may use FiboSearch."
+msgstr ""
+
+msgid "The search could not be run"
+msgstr ""
+
+msgid "The search statistics have been deleted."
+msgstr ""
+
+msgid "The self-test is running."
+msgstr ""
+
+msgid ""
+"The support information contains versions, product counts, status, language "
+"and the last error. No URLs, customer data or searches."
+msgstr ""
+
+msgid "The switch could not be completed. Nothing was changed."
+msgstr ""
+
+msgid ""
+"The theme calls FiboSearch in PHP (do_shortcode or a FiboSearch function). "
+"Change the call to nordicsearch_form() in a child theme."
+msgstr ""
+
+msgid "Theme code"
+msgstr ""
+
+msgid "Theme search field"
+msgstr ""
+
+msgid ""
+"These FiboSearch settings have no equivalent in NordicSearch Free. They are "
+"listed here so that nothing disappears unnoticed. FiboSearch keeps them (it "
+"is deactivated, not deleted)."
+msgstr ""
+
+msgid ""
+"These searches are only replayed in NordicSearch, unless you choose this."
+msgstr ""
+
+msgid ""
+"This widget was placed with FiboSearch. NordicSearch shows its search field "
+"here. Replace it with the NordicSearch widget or block when convenient."
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Type to open the search"
+msgstr ""
+
+msgid "Typed searches"
+msgstr ""
+
+msgid "Up to date"
+msgstr ""
+
+msgid "Update pending"
+msgstr ""
+
+msgid "What FiboSearch is used for on this site"
+msgstr ""
+
+msgid "What happens"
+msgstr ""
+
+msgid "Where"
+msgstr ""
+
+msgid "Widget"
+msgstr ""
+
+msgid "Without results"
+msgstr ""
+
+msgid "WooCommerce default search"
+msgstr ""
+
+msgid "WooCommerce standard search"
+msgstr ""
+
+msgid "You do not have permission to access this page."
+msgstr ""
+
+msgid "You do not have permission to do this."
+msgstr ""
+
+msgid ""
+"Your NordicSearch Pro version has no language support. Its rules apply to %s"
+" only. Update Pro."
+msgstr ""
+
+msgid ""
+"Your custom CSS styles FiboSearch classes. The NordicSearch field uses its "
+"own classes (.nordicsearch-form) and the theme typography."
+msgstr ""
+
+msgid ""
+"Your object cache cannot empty its in-memory layer, so a GTIN is looked up "
+"only when at most %d products share it."
+msgstr ""
+
+msgid ""
+"Your store search today: %s. The check runs the same searches in your "
+"current search and in NordicSearch, side by side. Your visitors see no "
+"change."
+msgstr ""
+
+msgid "default"
+msgstr ""
+
+msgid "engine %d"
+msgstr ""
+
+msgid "no index is active"
+msgstr ""
+
+msgid "test data"
+msgstr ""
+
+msgid "the index has been retired"
+msgstr ""
+
+msgid "the index pointer is out of date"
+msgstr ""
+
+msgid "the index was built by an older engine version"
+msgstr ""
+
+msgid "the index was built for another language engine"
+msgstr ""
+
+msgid "the language plugin does not answer"
+msgstr ""
+
+msgid "typed"
+msgstr ""
+
+msgid ""
+"Warning: %d GTIN is used by more than one product. A GTIN search shows the "
+"first visible product."
+msgid_plural ""
+"Warning: %d GTINs are used by more than one product. A GTIN search shows the"
+" first visible product."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"Warning: %d GTIN is shared by more products than that. A search for it shows"
+" the ordinary search result."
+msgid_plural ""
+"Warning: %d GTINs are shared by more products than that. A search for them "
+"shows the ordinary search result."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin.php:413
+msgid ""
+"The search index would be larger than the technical limit. NordicSearch is "
+"not used and the standard WooCommerce search is active."
+msgstr ""
