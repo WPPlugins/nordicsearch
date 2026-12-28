@@ -3,7 +3,7 @@
  * Plugin Name:       NordicSearch
  * Plugin URI:        https://wordpress.org/plugins/nordicsearch/
  * Description:       Fast, typo-tolerant product search for Danish, German, Swedish, Dutch, French, Norwegian, Spanish and Italian WooCommerce stores. Understands compound words, plurals and misspellings.
- * Version:           1.3.3
+ * Version:           1.3.4
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'NORDICSEARCH_VERSION', '1.3.3' );
+define( 'NORDICSEARCH_VERSION', '1.3.4' );
 define( 'NORDICSEARCH_FILE', __FILE__ );
 define( 'NORDICSEARCH_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -108,6 +108,7 @@ function nordicsearch_boot() {
 	NordicSearch\Migration::hooks();
 	NordicSearch\Suggest::hooks();
 	NordicSearch\ElementorSupport::hooks();
+	NordicSearch\ShopperTexts::init();
 	if ( is_admin() ) {
 		NordicSearch\Admin::hooks();
 	}

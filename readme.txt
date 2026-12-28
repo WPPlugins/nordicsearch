@@ -7,7 +7,7 @@ Requires PHP: 7.4
 Requires Plugins: woocommerce
 WC requires at least: 9.0
 WC tested up to: 11.3
-Stable tag: 1.3.3
+Stable tag: 1.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -124,6 +124,9 @@ The word stemmers (Danish, German, Swedish, Dutch, French, Norwegian, Spanish an
 
 == Changelog ==
 
+= 1.3.4 =
+* New: the texts shoppers see in the search field are now built in for Danish, German, Norwegian, Swedish, French, Spanish, Italian and Dutch. A translation from WordPress still comes first.
+
 = 1.3.3 =
 * New: developer filter nordicsearch_extra_index_text (for add-ons; no change without a listener).
 
@@ -168,6 +171,9 @@ The word stemmers (Danish, German, Swedish, Dutch, French, Norwegian, Spanish an
 * First release.
 
 == Upgrade Notice ==
+
+= 1.3.4 =
+Shoppers see the search field in the language of the shop.
 
 = 1.3.3 =
 Adds a developer filter for add-ons. No change for stores without an add-on that uses it.
